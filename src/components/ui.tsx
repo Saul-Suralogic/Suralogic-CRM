@@ -2,7 +2,7 @@ import { useEffect, useRef, type ReactNode } from 'react'
 import { X, Search, Inbox, ChevronRight } from 'lucide-react'
 import { initials, stageOf, type Stage } from '../data/model'
 export function Avatar({name, color = '#8d9fb8', size = 36}:{name:string;color?:string;size?:number}) {
-  return <span className="avatar" style={{width:size,height:size,background:`${color}27`,color}} aria-hidden="true">{initials(name)}</span>
+  return <span className="avatar" style={{width:size,height:size,background:`${color}27`,color:'var(--text)'}} aria-hidden="true">{initials(name)}</span>
 }
 export function StageBadge({stage}:{stage:Stage}) {
   const s = stageOf(stage)

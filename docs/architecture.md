@@ -23,3 +23,12 @@ La interfaz no llama servicios externos ni permite acceder al inventario o a los
 5. Seguridad, respaldos, pruebas unitarias/e2e y despliegue con Docker/Easypanel y Cloudflare.
 
 No agregar credenciales, archivos .env ni registros personales al repositorio público.
+
+## PC02 — identidad visual y flujo de trabajo (v0.2.0)
+
+- Navegación superior y composición editorial propia del CRM, sin barra lateral.
+- Bandeja de seguimiento de toda la cartera, con pendientes de primer contacto, oportunidades en proceso y registros recientes. Los pendientes se ordenan por antigüedad.
+- Agenda integrada con actividades pendientes del día y vencidas, completado directo y próximas citas.
+- Resumen y visualizaciones del periodo seleccionado separados de las actividades de toda la empresa.
+- Conserva las claves de almacenamiento de la demo; los cambios de la primera versión no se pierden al actualizar.
+- Tipografía IBM Plex Sans y Serif incorporada mediante Fontsource, sin peticiones a CDN. Identidad provisional.
