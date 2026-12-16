@@ -1,4 +1,6 @@
 export type TenantId = 'salas' | 'industrial'
+export type DevelopmentId = 'privadas-del-arenal' | 'punta-del-cielo'
+export type AcquisitionMode = 'contado' | 'financiamiento' | 'ambas'
 export type Stage = 'new' | 'contacted' | 'visit' | 'negotiation' | 'won' | 'lost'
 export type Source = 'Facebook' | 'Sitio web' | 'WhatsApp' | 'Referido' | 'Directo'
 export interface Tenant {
@@ -8,7 +10,7 @@ export interface Tenant {
 export interface Advisor { id: string; tenantId: TenantId; name: string; role: string; color: string }
 export interface Lead {
   id: string; tenantId: TenantId; name: string; email: string; phone: string
-  offer: string; value: number; stage: Stage; source: Source; advisorId: string
+  offer: string; developmentId?: DevelopmentId; acquisition?: AcquisitionMode; value: number; stage: Stage; source: Source; advisorId: string
   createdAt: string; updatedAt: string; notes: string
 }
 export interface Appointment {
@@ -16,7 +18,7 @@ export interface Appointment {
 }
 export type InventoryStatus = 'Disponible' | 'Apartado' | 'Vendido'
 export interface InventoryItem {
-  id: string; tenantId: TenantId; name: string; location: string; detail: string; value: number; status: InventoryStatus
+  id: string; tenantId: TenantId; developmentId?: DevelopmentId; name: string; location: string; detail: string; value: number; status: InventoryStatus
 }
 export interface DemoData { leads: Lead[]; appointments: Appointment[]; inventory: InventoryItem[] }
 export const stages = [

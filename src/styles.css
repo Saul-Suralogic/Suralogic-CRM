@@ -539,3 +539,24 @@ tbody tr:hover { background: var(--hover); }
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
 }
+
+/* Public development cards; commercial inventory below remains simulated. */
+.development-catalog { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.development-card { overflow:hidden; border-radius:16px; display:flex; flex-direction:column; transition:border-color .2s, box-shadow .2s; }
+.development-card.development-selected { border-color:var(--accent); box-shadow:0 0 0 1px var(--accent); }
+.development-photo { height:180px; position:relative; overflow:hidden; background:var(--surface-alt); }
+.development-photo img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .6s ease; }
+.development-card:hover .development-photo img { transform:scale(1.025); }
+.development-photo-label { position:absolute; bottom:12px; left:14px; font-size:11px; font-weight:600; color:#fff; background:#192b25d9; padding:6px 10px; border-radius:20px; }
+.development-content { padding:17px 19px; display:flex; flex:1; flex-direction:column; gap:12px; }
+.development-content h2 { font-size:21px; letter-spacing:-.045em; margin:0 0 5px; }
+.development-location { display:flex; align-items:center; gap:5px; color:var(--muted); font-size:12px; line-height:1.5; }
+.development-location svg { flex:none; color:var(--link); }
+.development-facts { display:grid; gap:4px; font-size:12px; color:var(--muted); line-height:1.5; }
+.development-facts strong { color:var(--text); font-size:15px; }
+.development-actions { display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between; align-items:center; margin-top:auto; padding-top:12px; border-top:1px solid var(--line); }
+.development-actions button[aria-pressed="true"] { color:var(--link); border-color:var(--accent); }
+.development-link { display:inline-flex; gap:4px; align-items:center; color:var(--link); font-size:12px; font-weight:650; text-decoration:none; }
+.development-link:hover { text-decoration:underline; }
+@media (max-width:780px) { .development-catalog { grid-template-columns:1fr; } .development-photo { height:170px; } }
+@media (prefers-reduced-motion:reduce) { .development-photo img,.development-card { transition:none; } .development-card:hover .development-photo img { transform:none; } }
