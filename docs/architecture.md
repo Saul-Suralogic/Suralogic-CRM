@@ -32,3 +32,11 @@ No agregar credenciales, archivos .env ni registros personales al repositorio p�
 - Resumen y visualizaciones del periodo seleccionado separados de las actividades de toda la empresa.
 - Conserva las claves de almacenamiento de la demo; los cambios de la primera versión no se pierden al actualizar.
 - Tipografía IBM Plex Sans y Serif incorporada mediante Fontsource, sin peticiones a CDN. Identidad provisional.
+
+## PC03 — interfaz expresiva (v0.3.0)
+
+- Tipografía Manrope para encabezados, IBM Plex Sans para datos operativos; ambas locales.
+- Siguiente primer contacto sugerido: prospecto nuevo más antiguo, no una recomendación de IA.
+- Progreso de agenda: completadas / todas las actividades con fecha hasta hoy, incluye pendientes vencidas.
+- Animaciones de transición, contadores al modificar el periodo o datos, progreso visual y feedback de acciones. Se respeta la preferencia de movimiento reducido del sistema.
+- Persistencia y modelo de datos de la demo sin cambios.

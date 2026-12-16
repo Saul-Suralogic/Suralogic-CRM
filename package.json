@@ -1,6 +1,6 @@
 {
   "name": "suralogic-crm",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -14,8 +14,8 @@
     "node": "^20.19.0 || >=22.12.0"
   },
   "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
     "@fontsource/ibm-plex-sans": "^5.3.1",
-    "@fontsource/ibm-plex-serif": "^5.3.1",
     "lucide-react": "^0.468.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",

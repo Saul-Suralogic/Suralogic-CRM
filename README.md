@@ -2,7 +2,7 @@
 
 CRM multiempresa. Primera versión demostrable para Grupo Salas, con una segunda empresa de ejemplo para comprobar la navegación por contexto.
 
-**Versión 0.2.0 — Demostración frontend. No usar con datos personales reales.**
+**Versión 0.3.0 — Demostración frontend. No usar con datos personales reales.**
 
 ## Ejecutar en Windows, Linux o macOS
 
@@ -28,7 +28,7 @@ La compilación genera `dist/`. No se requiere servidor, base de datos, API key 
 
 ## Qué incluye
 
-- Mesa comercial con navegación horizontal, bandeja de seguimiento por prioridad, agenda del día con completado directo, cartera y embudo.
+- Mesa comercial con navegación horizontal, bandeja de seguimiento por prioridad, agenda del día con completado directo y progreso, siguiente contacto sugerido y contadores animados de cartera.
 - Prospectos: alta, edición, búsqueda, filtros por etapa y asesor, paginación.
 - Embudo Kanban con arrastre y edición de etapa mediante formulario (también sin ratón).
 - Clientes derivados de oportunidades ganadas; cartera y métricas de asesores.
@@ -49,7 +49,7 @@ Todos los valores operativos, nombres de contactos y lotes son ficticios; no rep
 - `src/styles.css`: sistema visual adaptable, temas y diseño responsivo.
 - `tests/`: pruebas de aislamiento lógico, métricas y cambios de estado.
 
-React + TypeScript, Vite, Lucide y Recharts; estilos CSS propios y tipografías IBM Plex alojadas localmente.
+React + TypeScript, Vite, Lucide y Recharts; estilos CSS propios y tipografías Manrope e IBM Plex Sans alojadas localmente.
 
 ## Seguridad y próximos checkpoints
 

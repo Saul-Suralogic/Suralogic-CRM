@@ -123,7 +123,7 @@ export default function App() {
         <div className="demo-indicator"><i/> Modo demostración</div>
       </div></div>
     </header>
-    <main className="main-content" key={tenantId}>
+    <main className="main-content" key={tenantId + page}>
       {!storageOk && <div className="warning-banner">El almacenamiento local no está disponible. Los cambios se perderán al recargar.</div>}
       {page === 'dashboard' && <Dashboard leads={leads} appointments={appointments} advisors={team} tenant={tenant} days={days} setDays={setDays} onNavigate={nav} onEdit={setEdit} onAppointment={onAppointment}/>}
       {['leads', 'pipeline', 'clients'].includes(page) && <Leads key={page + tenantId} leads={leads} advisors={team} onEdit={setEdit} onMove={onMove} onNavigate={nav} query={query} setQuery={setQuery} clients={page === 'clients'} board={page === 'pipeline'}/>}
@@ -132,7 +132,7 @@ export default function App() {
       {page === 'inventory' && <Inventory items={inventory} tenant={tenant} onUpdate={onInventory}/>}
       {page === 'reports' && <Reports tenant={tenant} leads={leads} advisors={team}/>}
       {page === 'settings' && <Settings tenant={tenant} dark={dark} onToggle={() => setDark(!dark)} onReset={() => { setData(createDemo()); setToast('Datos de demostración restablecidos') }}/>}
-      <footer className="main-footer"><span>Suralogic CRM · v0.2.0</span><span>Datos ficticios · Sin conexión · MXN</span></footer>
+      <footer className="main-footer"><span>Suralogic CRM · v0.3.0</span><span>Datos ficticios · Sin conexión · MXN</span></footer>
     </main>
     {edit !== undefined && <LeadForm lead={edit} tenant={tenant} advisors={team} onClose={() => setEdit(undefined)} onSave={onSave}/>}
     {toast && <div className="toast" role="status"><CheckCircle2 size={19}/>{toast}<button className="icon-button small" aria-label="Cerrar aviso" onClick={() => setToast('')}><X size={17}/></button></div>}
